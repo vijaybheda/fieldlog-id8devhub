@@ -1,0 +1,20 @@
+# App icon manifest — edit this file, then run:
+#   dart run tool/generate_app_icons.dart
+
+icons:
+  add: strokeRoundedAdd01
+  check: strokeRoundedCheckmarkCircle01
+  clock: strokeRoundedClock01
+  sync: strokeRoundedRefresh
+  alert: strokeRoundedAlertCircle
+  cloudOff: strokeRoundedCloudOff
+  close: strokeRoundedCancel01
+  chevron: strokeRoundedArrowRight01
+  chevronLeft: strokeRoundedArrowLeft01
+  more: strokeRoundedMoreHorizontal
+  search: strokeRoundedSearch01
+  calendar: strokeRoundedCalendar03
+  camera: strokeRoundedCamera01
+  gallery: strokeRoundedImage01
+  store: strokeRoundedStore01
+  edit: strokeRoundedEdit02
