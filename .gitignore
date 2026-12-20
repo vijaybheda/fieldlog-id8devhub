@@ -52,3 +52,6 @@ app.*.map.json
 dart_defines.json
 .env
 .env.*
+
+# Local editor notes
+AGENTS.md
