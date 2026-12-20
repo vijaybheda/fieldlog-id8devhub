@@ -8,9 +8,9 @@ Bundle ID: `com.fieldlog.app` on Android and iOS.
 
 ## Screenshots
 
-Captured on a Pixel 7a. The same screens run on iOS, with platform date pickers, photo sheets, and navigation.
+Android shots are from a Pixel 7a. iOS shots are from an iPhone simulator and show the native toolbar, Cupertino date picker, and photo action sheet.
 
-### Light
+### Android light
 
 | Today, empty | Log visit | Saved on this phone |
 | :---: | :---: | :---: |
@@ -24,7 +24,7 @@ Captured on a Pixel 7a. The same screens run on iOS, with platform date pickers,
 | :---: |
 | <img src="docs/screenshots/today-list-light.jpeg" alt="Today list with outcome, note, photo thumbnail, and sync mark" width="220" /> |
 
-### Dark
+### Android dark
 
 | Today, empty | Log visit | Today's list |
 | :---: | :---: | :---: |
@@ -33,6 +33,16 @@ Captured on a Pixel 7a. The same screens run on iOS, with platform date pickers,
 | Visit details | Shop-front photo | Edit visit |
 | :---: | :---: | :---: |
 | <img src="docs/screenshots/visit-details-dark.jpeg" alt="Visit details sheet, dark theme" width="220" /> | <img src="docs/screenshots/photo-viewer-dark.jpeg" alt="Full-screen shop-front photo viewer, dark theme" width="220" /> | <img src="docs/screenshots/edit-visit-dark.jpeg" alt="Edit visit form with two photos, dark theme" width="220" /> |
+
+### iOS
+
+| Today, native toolbar | Log visit | Visit details |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/ios-today.png" alt="iOS Today screen with native toolbar and date switcher" width="220" /> | <img src="docs/screenshots/ios-log-visit.png" alt="iOS Log visit form" width="220" /> | <img src="docs/screenshots/ios-visit-details.png" alt="iOS visit details sheet" width="220" /> |
+
+| Cupertino date picker | Cupertino photo action sheet |
+| :---: | :---: |
+| <img src="docs/screenshots/ios-date-picker.png" alt="Cupertino date picker on Log visit" width="220" /> | <img src="docs/screenshots/ios-photo-sheet.png" alt="Cupertino action sheet for Take Photo or Choose from Library" width="220" /> |
 
 ## Run
 
